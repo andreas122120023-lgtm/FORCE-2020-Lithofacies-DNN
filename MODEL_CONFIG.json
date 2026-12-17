@@ -1,0 +1,63 @@
+{
+    "model_name": "V4_FE3_Production_Ensemble",
+    "feature_set": "FE3_Extended_Multiscale",
+    "input_dim": 70,
+    "output_dim": 12,
+    "model_names": [
+        "M1_ARC0_LR0.001",
+        "M3_ARC1_LR0.01",
+        "M2_ARC1_LR0.01",
+        "M2_ARC1_LR0.005",
+        "M2_ARC2_LR0.001",
+        "M2_ARC2_LR0.01",
+        "M3_ARC2_LR0.001",
+        "M3_ARC1_LR0.001",
+        "M3_ARC0_LR0.01",
+        "M2_ARC0_LR0.001"
+    ],
+    "ensemble_weights": [
+        0.1438243657487448,
+        0.10447451581839814,
+        0.10146880593618167,
+        0.09898204105932609,
+        0.097975879083334,
+        0.0974055281190051,
+        0.09215008758532607,
+        0.08897794504901307,
+        0.08781674865225249,
+        0.08692408294841847
+    ],
+    "class_codes": [
+        30000,
+        65000,
+        65030,
+        70000,
+        70032,
+        74000,
+        80000,
+        86000,
+        88000,
+        90000,
+        93000,
+        99000
+    ],
+    "class_names": [
+        "Sandstone",
+        "Shale",
+        "Sandstone/Shale",
+        "Limestone",
+        "Chalk",
+        "Dolomite",
+        "Marl",
+        "Halite",
+        "Anhydrite",
+        "Coal",
+        "Basement",
+        "Tuff"
+    ],
+    "input_type": "PREPROCESSED_FE3_FEATURES",
+    "raw_well_log_preprocessing_verified": false,
+    "full_v4_ensemble": false,
+    "configuration_frozen": true,
+    "model_sha256": "67c4a8016304280dec7585dae86c68cf5ea3c948c10312e647b94ceaeac22939"
+}

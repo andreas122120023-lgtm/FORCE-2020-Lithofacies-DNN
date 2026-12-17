@@ -1,0 +1,31 @@
+{
+  "stage": "6_STREAMLIT_RUNTIME_TEST",
+  "streamlit_version": "1.68.0",
+  "torch_version": "2.14.1+cu130",
+  "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "total_tests": 15,
+  "passed_tests": 15,
+  "failed_tests": 0,
+  "runtime_validation_passed": true,
+  "raw_prediction_parity": {
+    "samples": 22951,
+    "class_agreement_percent": 100.0,
+    "different_predictions": 0,
+    "confidence_mae": 9.288414039263296e-09,
+    "confidence_max_error": 2.980194091506405e-08
+  },
+  "fe3_prediction_parity": {
+    "samples": 3000,
+    "class_agreement_percent": 100.0,
+    "probability_mae": 0.0,
+    "probability_max_error": 0.0
+  },
+  "historical_numerical_parity": true,
+  "historical_prediction_parity": true,
+  "training_repeated": false,
+  "browser_ui_verified": false,
+  "actual_file_upload_verified": false,
+  "independent_test_evaluation": false,
+  "production_ready": false,
+  "elapsed_seconds": 58.79
+}

@@ -1,0 +1,4 @@
+STEP,BEFORE,AFTER,REMOVED
+Complete input logs,27691,22951,4740
+Physical validity,22951,22951,0
+Remove duplicate depth,22951,22951,0
